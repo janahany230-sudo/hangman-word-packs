@@ -1,0 +1,125 @@
+{
+  "pack": "programming",
+  "words": [
+    {
+      "word": "python",
+      "hint": "لغة اسمها زي ثعبان"
+    },
+    {
+      "word": "variable",
+      "hint": "بنخزن فيه قيمة"
+    },
+    {
+      "word": "function",
+      "hint": "كتلة كود بنستدعيها"
+    },
+    {
+      "word": "loop",
+      "hint": "تكرار"
+    },
+    {
+      "word": "string",
+      "hint": "نص"
+    },
+    {
+      "word": "integer",
+      "hint": "رقم صحيح"
+    },
+    {
+      "word": "boolean",
+      "hint": "صح أو غلط"
+    },
+    {
+      "word": "array",
+      "hint": "مجموعة عناصر مرتبة"
+    },
+    {
+      "word": "compiler",
+      "hint": "بيترجم الكود"
+    },
+    {
+      "word": "debug",
+      "hint": "بنصلح بيه الأخطاء"
+    },
+    {
+      "word": "algorithm",
+      "hint": "خطوات حل مشكلة"
+    },
+    {
+      "word": "syntax",
+      "hint": "قواعد كتابة اللغة"
+    },
+    {
+      "word": "class",
+      "hint": "قالب لعمل objects"
+    },
+    {
+      "word": "object",
+      "hint": "نسخة من class"
+    },
+    {
+      "word": "module",
+      "hint": "ملف فيه كود نستورده"
+    },
+    {
+      "word": "import",
+      "hint": "بنجيب بيه مكتبة"
+    },
+    {
+      "word": "return",
+      "hint": "بيرجع قيمة من function"
+    },
+    {
+      "word": "keyword",
+      "hint": "كلمة محجوزة في اللغة"
+    },
+    {
+      "word": "operator",
+      "hint": "زي + و -"
+    },
+    {
+      "word": "comment",
+      "hint": "ملاحظة بالكود مش بتتنفذ"
+    },
+    {
+      "word": "recursion",
+      "hint": "function بتنادي نفسها"
+    },
+    {
+      "word": "dictionary",
+      "hint": "مفاتيح وقيم"
+    },
+    {
+      "word": "tuple",
+      "hint": "list مبتتغيرش"
+    },
+    {
+      "word": "index",
+      "hint": "رقم مكان العنصر"
+    },
+    {
+      "word": "input",
+      "hint": "بياخد قيمة من المستخدم"
+    },
+    {
+      "word": "output",
+      "hint": "بيطبع النتيجة"
+    },
+    {
+      "word": "github",
+      "hint": "موقع لحفظ الكود"
+    },
+    {
+      "word": "branch",
+      "hint": "فرع في git"
+    },
+    {
+      "word": "commit",
+      "hint": "حفظ تغيير في git"
+    },
+    {
+      "word": "database",
+      "hint": "مخزن بيانات منظم"
+    }
+  ]
+}
