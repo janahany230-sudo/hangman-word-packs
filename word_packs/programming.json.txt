@@ -1,0 +1,125 @@
+{
+  "pack": "programming",
+  "words": [
+    {
+      "word": "python",
+      "hint": "A language named after a snake"
+    },
+    {
+      "word": "variable",
+      "hint": "It stores a value"
+    },
+    {
+      "word": "function",
+      "hint": "A block of code you call"
+    },
+    {
+      "word": "loop",
+      "hint": "Repeats the same steps"
+    },
+    {
+      "word": "string",
+      "hint": "Text inside quotes"
+    },
+    {
+      "word": "integer",
+      "hint": "A whole number"
+    },
+    {
+      "word": "boolean",
+      "hint": "True or false"
+    },
+    {
+      "word": "array",
+      "hint": "An ordered list of items"
+    },
+    {
+      "word": "compiler",
+      "hint": "Translates code into machine language"
+    },
+    {
+      "word": "debug",
+      "hint": "Find and fix errors"
+    },
+    {
+      "word": "algorithm",
+      "hint": "Step by step solution to a problem"
+    },
+    {
+      "word": "syntax",
+      "hint": "The grammar rules of a language"
+    },
+    {
+      "word": "class",
+      "hint": "A blueprint for objects"
+    },
+    {
+      "word": "object",
+      "hint": "An instance of a class"
+    },
+    {
+      "word": "module",
+      "hint": "A file of reusable code"
+    },
+    {
+      "word": "import",
+      "hint": "Brings a module into your code"
+    },
+    {
+      "word": "return",
+      "hint": "Sends a value back from a function"
+    },
+    {
+      "word": "keyword",
+      "hint": "A reserved word like if or for"
+    },
+    {
+      "word": "operator",
+      "hint": "A symbol like plus or equals"
+    },
+    {
+      "word": "comment",
+      "hint": "A note the program ignores"
+    },
+    {
+      "word": "recursion",
+      "hint": "A function that calls itself"
+    },
+    {
+      "word": "dictionary",
+      "hint": "Stores key and value pairs"
+    },
+    {
+      "word": "tuple",
+      "hint": "An ordered list that cannot change"
+    },
+    {
+      "word": "index",
+      "hint": "The position of an item"
+    },
+    {
+      "word": "input",
+      "hint": "Data that goes into the program"
+    },
+    {
+      "word": "output",
+      "hint": "What the program produces"
+    },
+    {
+      "word": "github",
+      "hint": "Where code is stored online"
+    },
+    {
+      "word": "branch",
+      "hint": "A separate line of work in git"
+    },
+    {
+      "word": "commit",
+      "hint": "Saves a change in git"
+    },
+    {
+      "word": "database",
+      "hint": "An organized collection of data"
+    }
+  ]
+}

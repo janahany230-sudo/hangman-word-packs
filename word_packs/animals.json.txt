@@ -1,0 +1,125 @@
+{
+  "pack": "animals",
+  "words": [
+    {
+      "word": "elephant",
+      "hint": "The largest land animal"
+    },
+    {
+      "word": "giraffe",
+      "hint": "It has a very long neck"
+    },
+    {
+      "word": "penguin",
+      "hint": "A bird that cannot fly and lives on ice"
+    },
+    {
+      "word": "dolphin",
+      "hint": "Smart and lives in the sea"
+    },
+    {
+      "word": "kangaroo",
+      "hint": "It hops and has a pouch"
+    },
+    {
+      "word": "tiger",
+      "hint": "A big striped cat"
+    },
+    {
+      "word": "lion",
+      "hint": "King of the jungle"
+    },
+    {
+      "word": "zebra",
+      "hint": "A horse with black and white stripes"
+    },
+    {
+      "word": "monkey",
+      "hint": "Loves bananas and climbs trees"
+    },
+    {
+      "word": "camel",
+      "hint": "Has a hump and lives in the desert"
+    },
+    {
+      "word": "rabbit",
+      "hint": "Long ears and it hops"
+    },
+    {
+      "word": "turtle",
+      "hint": "Carries its shell on its back"
+    },
+    {
+      "word": "eagle",
+      "hint": "A sharp eyed bird of prey"
+    },
+    {
+      "word": "shark",
+      "hint": "A dangerous fish with sharp teeth"
+    },
+    {
+      "word": "whale",
+      "hint": "The largest animal in the ocean"
+    },
+    {
+      "word": "crocodile",
+      "hint": "A reptile with a big bite"
+    },
+    {
+      "word": "hippo",
+      "hint": "A huge animal that lives in rivers"
+    },
+    {
+      "word": "panda",
+      "hint": "Black and white and eats bamboo"
+    },
+    {
+      "word": "wolf",
+      "hint": "Howls and lives in a pack"
+    },
+    {
+      "word": "fox",
+      "hint": "Clever, with a bushy tail"
+    },
+    {
+      "word": "horse",
+      "hint": "You ride it and it gallops"
+    },
+    {
+      "word": "donkey",
+      "hint": "Like a small horse with long ears"
+    },
+    {
+      "word": "sheep",
+      "hint": "Wool comes from it"
+    },
+    {
+      "word": "goat",
+      "hint": "Climbs rocks and has horns"
+    },
+    {
+      "word": "chicken",
+      "hint": "Poultry you roast or grill"
+    },
+    {
+      "word": "octopus",
+      "hint": "It has eight arms"
+    },
+    {
+      "word": "butterfly",
+      "hint": "It was once a caterpillar"
+    },
+    {
+      "word": "bat",
+      "hint": "The only mammal that flies"
+    },
+    {
+      "word": "cheetah",
+      "hint": "The fastest land animal"
+    },
+    {
+      "word": "gorilla",
+      "hint": "The largest ape"
+    }
+  ]
+}
