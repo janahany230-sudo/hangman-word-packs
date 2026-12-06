@@ -1,0 +1,125 @@
+{
+  "pack": "movies",
+  "words": [
+    {
+      "word": "titanic",
+      "hint": "A ship that sank and a love story"
+    },
+    {
+      "word": "avatar",
+      "hint": "The planet Pandora"
+    },
+    {
+      "word": "inception",
+      "hint": "A dream inside a dream"
+    },
+    {
+      "word": "frozen",
+      "hint": "Elsa and Anna"
+    },
+    {
+      "word": "shrek",
+      "hint": "A green ogre"
+    },
+    {
+      "word": "gladiator",
+      "hint": "A Roman fighter"
+    },
+    {
+      "word": "matrix",
+      "hint": "The red pill and the blue pill"
+    },
+    {
+      "word": "joker",
+      "hint": "Batman's enemy"
+    },
+    {
+      "word": "avengers",
+      "hint": "Earth's mightiest heroes"
+    },
+    {
+      "word": "coco",
+      "hint": "A boy, a guitar and the Day of the Dead"
+    },
+    {
+      "word": "up",
+      "hint": "An old man and a house of balloons"
+    },
+    {
+      "word": "cars",
+      "hint": "Talking race cars"
+    },
+    {
+      "word": "moana",
+      "hint": "A girl who sails across the ocean"
+    },
+    {
+      "word": "aladdin",
+      "hint": "A genie in a lamp"
+    },
+    {
+      "word": "batman",
+      "hint": "The Dark Knight of Gotham"
+    },
+    {
+      "word": "superman",
+      "hint": "Faster than a speeding bullet"
+    },
+    {
+      "word": "spiderman",
+      "hint": "Bitten by a radioactive spider"
+    },
+    {
+      "word": "jaws",
+      "hint": "A giant shark attacks a beach"
+    },
+    {
+      "word": "rocky",
+      "hint": "A boxer from Philadelphia"
+    },
+    {
+      "word": "psycho",
+      "hint": "The famous shower scene"
+    },
+    {
+      "word": "bambi",
+      "hint": "A young deer in the forest"
+    },
+    {
+      "word": "dumbo",
+      "hint": "An elephant that flies with its ears"
+    },
+    {
+      "word": "tangled",
+      "hint": "Rapunzel and her long hair"
+    },
+    {
+      "word": "zootopia",
+      "hint": "A rabbit cop and a fox"
+    },
+    {
+      "word": "minions",
+      "hint": "Yellow helpers with goggles"
+    },
+    {
+      "word": "ratatouille",
+      "hint": "A rat who becomes a chef"
+    },
+    {
+      "word": "madagascar",
+      "hint": "Zoo animals on an island"
+    },
+    {
+      "word": "gravity",
+      "hint": "Lost in space after an accident"
+    },
+    {
+      "word": "interstellar",
+      "hint": "Travel through a wormhole"
+    },
+    {
+      "word": "parasite",
+      "hint": "A poor family and a rich house"
+    }
+  ]
+}
