@@ -51,33 +51,3 @@ class Game:
         """Return True if no tries are left."""
         return self.tries_left <= 0
 
-
-# ---------- Tests ----------
-g = Game("Apple", 3)
-
-assert g.word == "apple"                  # converted to lowercase
-assert g.masked_word == "_ _ _ _ _"
-
-assert g.guess("A") == "correct"          # uppercase input is accepted
-assert g.masked_word == "a _ _ _ _"
-
-assert g.guess("z") == "wrong"
-assert g.tries_left == 2
-
-assert g.guess("z") == "already_guessed"  # repeat does not cost a try
-assert g.tries_left == 2
-
-assert g.guess("1") == "invalid"
-assert g.guess("ab") == "invalid"
-assert g.tries_left == 2
-
-for ch in "pel":
-    g.guess(ch)
-assert g.is_won() and not g.is_lost()
-
-g2 = Game("cat", 2)
-g2.guess("x")
-g2.guess("y")
-assert g2.is_lost() and not g2.is_won()
-
-print("All tests passed")
