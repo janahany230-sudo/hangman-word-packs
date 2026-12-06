@@ -1,0 +1,125 @@
+{
+  "pack": "countries",
+  "words": [
+    {
+      "word": "egypt",
+      "hint": "بلد الأهرامات"
+    },
+    {
+      "word": "france",
+      "hint": "برج إيفل فيها"
+    },
+    {
+      "word": "japan",
+      "hint": "بلد الشمس المشرقة"
+    },
+    {
+      "word": "brazil",
+      "hint": "بلد كرة القدم والسامبا"
+    },
+    {
+      "word": "canada",
+      "hint": "ورق القيقب على علمها"
+    },
+    {
+      "word": "germany",
+      "hint": "بلد البيرة والسيارات الفاخرة"
+    },
+    {
+      "word": "italy",
+      "hint": "على شكل جزمة"
+    },
+    {
+      "word": "spain",
+      "hint": "بلد الفلامنكو"
+    },
+    {
+      "word": "china",
+      "hint": "السور العظيم"
+    },
+    {
+      "word": "india",
+      "hint": "تاج محل فيها"
+    },
+    {
+      "word": "russia",
+      "hint": "أكبر دولة في العالم"
+    },
+    {
+      "word": "australia",
+      "hint": "بلد الكنغر"
+    },
+    {
+      "word": "mexico",
+      "hint": "بلد التاكو"
+    },
+    {
+      "word": "argentina",
+      "hint": "بلد ميسي"
+    },
+    {
+      "word": "turkey",
+      "hint": "بين آسيا وأوروبا"
+    },
+    {
+      "word": "greece",
+      "hint": "بلد الفلاسفة والأولمبياد"
+    },
+    {
+      "word": "norway",
+      "hint": "بلد الفيوردات"
+    },
+    {
+      "word": "sweden",
+      "hint": "بلد إيكيا"
+    },
+    {
+      "word": "morocco",
+      "hint": "بلد المغرب العربي، عاصمتها الرباط"
+    },
+    {
+      "word": "jordan",
+      "hint": "فيها مدينة البتراء"
+    },
+    {
+      "word": "kenya",
+      "hint": "بلد السفاري في أفريقيا"
+    },
+    {
+      "word": "nigeria",
+      "hint": "أكثر دولة أفريقية سكانا"
+    },
+    {
+      "word": "peru",
+      "hint": "فيها ماتشو بيتشو"
+    },
+    {
+      "word": "chile",
+      "hint": "دولة طويلة وضيقة"
+    },
+    {
+      "word": "portugal",
+      "hint": "بلد رونالدو"
+    },
+    {
+      "word": "ireland",
+      "hint": "الجزيرة الخضراء"
+    },
+    {
+      "word": "poland",
+      "hint": "عاصمتها وارسو"
+    },
+    {
+      "word": "thailand",
+      "hint": "بلد الابتسامة وجنوب شرق آسيا"
+    },
+    {
+      "word": "vietnam",
+      "hint": "عاصمتها هانوي"
+    },
+    {
+      "word": "switzerland",
+      "hint": "بلد الساعات والشوكولاتة"
+    }
+  ]
+}
