@@ -1,0 +1,125 @@
+{
+  "pack": "movies",
+  "words": [
+    {
+      "word": "titanic",
+      "hint": "سفينة غرقت وقصة حب"
+    },
+    {
+      "word": "avatar",
+      "hint": "كوكب باندورا"
+    },
+    {
+      "word": "inception",
+      "hint": "حلم داخل حلم"
+    },
+    {
+      "word": "frozen",
+      "hint": "إلسا وآنا"
+    },
+    {
+      "word": "shrek",
+      "hint": "غول أخضر"
+    },
+    {
+      "word": "gladiator",
+      "hint": "مصارع روماني"
+    },
+    {
+      "word": "matrix",
+      "hint": "الحبة الحمرا والزرقا"
+    },
+    {
+      "word": "joker",
+      "hint": "عدو باتمان"
+    },
+    {
+      "word": "avengers",
+      "hint": "أبطال خارقين مع بعض"
+    },
+    {
+      "word": "coco",
+      "hint": "فيلم رسوم عن الموتى في المكسيك"
+    },
+    {
+      "word": "up",
+      "hint": "بيت بيطير بالبلالين"
+    },
+    {
+      "word": "cars",
+      "hint": "سيارات ناطقة وسباقات"
+    },
+    {
+      "word": "moana",
+      "hint": "فيلم رسوم عن بنت والمحيط"
+    },
+    {
+      "word": "aladdin",
+      "hint": "مصباح وجني"
+    },
+    {
+      "word": "batman",
+      "hint": "فارس الظلام"
+    },
+    {
+      "word": "superman",
+      "hint": "بيطير ولابس كابات"
+    },
+    {
+      "word": "spiderman",
+      "hint": "رجل العنكبوت"
+    },
+    {
+      "word": "jaws",
+      "hint": "قرش مرعب"
+    },
+    {
+      "word": "rocky",
+      "hint": "ملاكم مشهور"
+    },
+    {
+      "word": "psycho",
+      "hint": "فيلم رعب كلاسيكي"
+    },
+    {
+      "word": "bambi",
+      "hint": "غزال صغير"
+    },
+    {
+      "word": "dumbo",
+      "hint": "فيل ودانه كبيرة بتطيره"
+    },
+    {
+      "word": "tangled",
+      "hint": "بنت شعرها طويل جدا"
+    },
+    {
+      "word": "zootopia",
+      "hint": "مدينة الحيوانات"
+    },
+    {
+      "word": "minions",
+      "hint": "كائنات صفرا صغيرة"
+    },
+    {
+      "word": "ratatouille",
+      "hint": "فار بيطبخ"
+    },
+    {
+      "word": "madagascar",
+      "hint": "حيوانات هربت من حديقة الحيوان"
+    },
+    {
+      "word": "gravity",
+      "hint": "رواد فضاء تايهين"
+    },
+    {
+      "word": "interstellar",
+      "hint": "رحلة عبر ثقب دودي"
+    },
+    {
+      "word": "parasite",
+      "hint": "فيلم كوري فاز بالأوسكار"
+    }
+  ]
+}

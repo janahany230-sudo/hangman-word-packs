@@ -1,0 +1,125 @@
+{
+  "pack": "food",
+  "words": [
+    {
+      "word": "pizza",
+      "hint": "إيطالي وعليه جبنة"
+    },
+    {
+      "word": "burger",
+      "hint": "ساندوتش لحمة"
+    },
+    {
+      "word": "koshari",
+      "hint": "أكلة مصرية أرز وعدس ومكرونة"
+    },
+    {
+      "word": "falafel",
+      "hint": "طعمية"
+    },
+    {
+      "word": "shawarma",
+      "hint": "لحمة بتلف على سيخ"
+    },
+    {
+      "word": "pasta",
+      "hint": "مكرونة"
+    },
+    {
+      "word": "sushi",
+      "hint": "أكلة يابانية بالسمك والأرز"
+    },
+    {
+      "word": "salad",
+      "hint": "خضار طازة"
+    },
+    {
+      "word": "chocolate",
+      "hint": "حلو من الكاكاو"
+    },
+    {
+      "word": "cheese",
+      "hint": "جبنة"
+    },
+    {
+      "word": "bread",
+      "hint": "عيش"
+    },
+    {
+      "word": "rice",
+      "hint": "أرز"
+    },
+    {
+      "word": "chicken",
+      "hint": "فراخ"
+    },
+    {
+      "word": "soup",
+      "hint": "شوربة"
+    },
+    {
+      "word": "sandwich",
+      "hint": "بين شريحتين عيش"
+    },
+    {
+      "word": "pancake",
+      "hint": "فطيرة رفيعة على الفطار"
+    },
+    {
+      "word": "waffle",
+      "hint": "وافل بشبكة"
+    },
+    {
+      "word": "icecream",
+      "hint": "حلو بارد"
+    },
+    {
+      "word": "cake",
+      "hint": "بنطفي عليه شموع"
+    },
+    {
+      "word": "donut",
+      "hint": "حلقة محلاة"
+    },
+    {
+      "word": "tomato",
+      "hint": "أحمر ومستخدم في السلطة"
+    },
+    {
+      "word": "potato",
+      "hint": "بنعمل منها شيبسي"
+    },
+    {
+      "word": "banana",
+      "hint": "فاكهة صفرا"
+    },
+    {
+      "word": "apple",
+      "hint": "فاكهة حمرا أو خضرا"
+    },
+    {
+      "word": "orange",
+      "hint": "برتقان"
+    },
+    {
+      "word": "mango",
+      "hint": "ملك الفواكه الصيفي"
+    },
+    {
+      "word": "strawberry",
+      "hint": "فراولة"
+    },
+    {
+      "word": "honey",
+      "hint": "من النحل"
+    },
+    {
+      "word": "yogurt",
+      "hint": "زبادي"
+    },
+    {
+      "word": "omelette",
+      "hint": "بيض مقلي"
+    }
+  ]
+}
