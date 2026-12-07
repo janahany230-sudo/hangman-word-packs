@@ -1,0 +1,125 @@
+{
+  "pack": "animals",
+  "words": [
+    {
+      "word": "elephant",
+      "hint": "أكبر حيوان بري"
+    },
+    {
+      "word": "giraffe",
+      "hint": "رقبته طويلة جدا"
+    },
+    {
+      "word": "penguin",
+      "hint": "طير مبيطيرش وعايش في الجليد"
+    },
+    {
+      "word": "dolphin",
+      "hint": "ذكي وبيعيش في البحر"
+    },
+    {
+      "word": "kangaroo",
+      "hint": "بيقفز وعنده كيس"
+    },
+    {
+      "word": "tiger",
+      "hint": "قط كبير مخطط"
+    },
+    {
+      "word": "lion",
+      "hint": "ملك الغابة"
+    },
+    {
+      "word": "zebra",
+      "hint": "حصان بخطوط سودا وبيضا"
+    },
+    {
+      "word": "monkey",
+      "hint": "بيحب الموز"
+    },
+    {
+      "word": "camel",
+      "hint": "سفينة الصحراء"
+    },
+    {
+      "word": "rabbit",
+      "hint": "ودانه طويلة وبياكل جزر"
+    },
+    {
+      "word": "turtle",
+      "hint": "بطيء وعلى ضهره درع"
+    },
+    {
+      "word": "eagle",
+      "hint": "طير جارح نظره حاد"
+    },
+    {
+      "word": "shark",
+      "hint": "سمكة مفترسة كبيرة"
+    },
+    {
+      "word": "whale",
+      "hint": "أكبر حيوان في العالم"
+    },
+    {
+      "word": "crocodile",
+      "hint": "تمساح"
+    },
+    {
+      "word": "hippo",
+      "hint": "فرس النهر"
+    },
+    {
+      "word": "panda",
+      "hint": "دب أبيض وأسود وبياكل خيزران"
+    },
+    {
+      "word": "wolf",
+      "hint": "بيعوي في الليل"
+    },
+    {
+      "word": "fox",
+      "hint": "ماكر وذيله كثيف"
+    },
+    {
+      "word": "horse",
+      "hint": "بنركبه وبيجري بسرعة"
+    },
+    {
+      "word": "donkey",
+      "hint": "حمار"
+    },
+    {
+      "word": "sheep",
+      "hint": "صوفه بيتعمل منه ملابس"
+    },
+    {
+      "word": "goat",
+      "hint": "ماعز"
+    },
+    {
+      "word": "chicken",
+      "hint": "بتبيض وعايشة في الغيط"
+    },
+    {
+      "word": "octopus",
+      "hint": "عنده 8 أذرع"
+    },
+    {
+      "word": "butterfly",
+      "hint": "حشرة ملونة بجناحين"
+    },
+    {
+      "word": "bat",
+      "hint": "بيطير بالليل وهو ثديي"
+    },
+    {
+      "word": "cheetah",
+      "hint": "أسرع حيوان بري"
+    },
+    {
+      "word": "gorilla",
+      "hint": "أكبر القردة"
+    }
+  ]
+}
