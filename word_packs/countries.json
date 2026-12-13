@@ -1,0 +1,125 @@
+{
+  "pack": "countries",
+  "words": [
+    {
+      "word": "egypt",
+      "hint": "Home of the pyramids"
+    },
+    {
+      "word": "france",
+      "hint": "The Eiffel Tower is here"
+    },
+    {
+      "word": "japan",
+      "hint": "Land of the rising sun"
+    },
+    {
+      "word": "brazil",
+      "hint": "Football and samba"
+    },
+    {
+      "word": "canada",
+      "hint": "A maple leaf on its flag"
+    },
+    {
+      "word": "germany",
+      "hint": "Beer and luxury cars"
+    },
+    {
+      "word": "italy",
+      "hint": "Shaped like a boot"
+    },
+    {
+      "word": "spain",
+      "hint": "Flamenco and paella"
+    },
+    {
+      "word": "china",
+      "hint": "Home of the Great Wall"
+    },
+    {
+      "word": "india",
+      "hint": "Home of the Taj Mahal"
+    },
+    {
+      "word": "russia",
+      "hint": "The largest country in the world"
+    },
+    {
+      "word": "australia",
+      "hint": "Kangaroos and the Great Barrier Reef"
+    },
+    {
+      "word": "mexico",
+      "hint": "Tacos and ancient pyramids"
+    },
+    {
+      "word": "argentina",
+      "hint": "Home of tango"
+    },
+    {
+      "word": "turkey",
+      "hint": "Istanbul and the Bosphorus"
+    },
+    {
+      "word": "greece",
+      "hint": "Birthplace of democracy"
+    },
+    {
+      "word": "norway",
+      "hint": "Land of the fjords"
+    },
+    {
+      "word": "sweden",
+      "hint": "Home of IKEA"
+    },
+    {
+      "word": "morocco",
+      "hint": "Marrakesh and the Atlas Mountains"
+    },
+    {
+      "word": "jordan",
+      "hint": "Petra and the Dead Sea"
+    },
+    {
+      "word": "kenya",
+      "hint": "Safaris and long distance runners"
+    },
+    {
+      "word": "nigeria",
+      "hint": "Africa's most populous country"
+    },
+    {
+      "word": "peru",
+      "hint": "Machu Picchu is here"
+    },
+    {
+      "word": "chile",
+      "hint": "The longest country in the world"
+    },
+    {
+      "word": "portugal",
+      "hint": "Lisbon and port wine"
+    },
+    {
+      "word": "ireland",
+      "hint": "The Emerald Isle"
+    },
+    {
+      "word": "poland",
+      "hint": "Warsaw and the Baltic coast"
+    },
+    {
+      "word": "thailand",
+      "hint": "Bangkok and tropical beaches"
+    },
+    {
+      "word": "vietnam",
+      "hint": "Hanoi and Ha Long Bay"
+    },
+    {
+      "word": "switzerland",
+      "hint": "Alps, chocolate and watches"
+    }
+  ]
+}
