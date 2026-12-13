@@ -1,0 +1,125 @@
+{
+  "pack": "food",
+  "words": [
+    {
+      "word": "pizza",
+      "hint": "Italian, with cheese on top"
+    },
+    {
+      "word": "burger",
+      "hint": "A meat sandwich"
+    },
+    {
+      "word": "koshari",
+      "hint": "An Egyptian dish of rice, lentils and pasta"
+    },
+    {
+      "word": "falafel",
+      "hint": "Fried balls of chickpeas"
+    },
+    {
+      "word": "shawarma",
+      "hint": "Meat roasted on a spit"
+    },
+    {
+      "word": "pasta",
+      "hint": "Spaghetti and macaroni"
+    },
+    {
+      "word": "sushi",
+      "hint": "A Japanese dish with fish and rice"
+    },
+    {
+      "word": "salad",
+      "hint": "Fresh vegetables in a bowl"
+    },
+    {
+      "word": "chocolate",
+      "hint": "Sweet and made from cocoa"
+    },
+    {
+      "word": "cheese",
+      "hint": "Made from milk and goes on pizza"
+    },
+    {
+      "word": "bread",
+      "hint": "Baked from flour"
+    },
+    {
+      "word": "rice",
+      "hint": "Small white grains"
+    },
+    {
+      "word": "chicken",
+      "hint": "Poultry you roast or grill"
+    },
+    {
+      "word": "soup",
+      "hint": "A warm liquid dish"
+    },
+    {
+      "word": "sandwich",
+      "hint": "Filling between two slices of bread"
+    },
+    {
+      "word": "pancake",
+      "hint": "Flat and round, eaten with syrup"
+    },
+    {
+      "word": "waffle",
+      "hint": "It has squares and goes with syrup"
+    },
+    {
+      "word": "icecream",
+      "hint": "Cold and sweet, it melts fast"
+    },
+    {
+      "word": "cake",
+      "hint": "Baked for birthdays"
+    },
+    {
+      "word": "donut",
+      "hint": "Round with a hole in the middle"
+    },
+    {
+      "word": "tomato",
+      "hint": "Red and used in sauce"
+    },
+    {
+      "word": "potato",
+      "hint": "Used to make fries"
+    },
+    {
+      "word": "banana",
+      "hint": "Long and yellow"
+    },
+    {
+      "word": "apple",
+      "hint": "A red or green fruit"
+    },
+    {
+      "word": "orange",
+      "hint": "A citrus fruit and a colour"
+    },
+    {
+      "word": "mango",
+      "hint": "A sweet tropical fruit"
+    },
+    {
+      "word": "strawberry",
+      "hint": "Red with tiny seeds"
+    },
+    {
+      "word": "honey",
+      "hint": "Sweet and made by bees"
+    },
+    {
+      "word": "yogurt",
+      "hint": "Creamy and made from milk"
+    },
+    {
+      "word": "omelette",
+      "hint": "Eggs beaten and fried"
+    }
+  ]
+}
