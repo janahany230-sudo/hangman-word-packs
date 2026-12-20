@@ -40,12 +40,15 @@ def play_round():
 
     game = Game(entry["word"], get_max_tries(level))
     hint_used = False
+    last_message = None
     print(f"\nCategory: {pack}")
 
     while not game.is_won() and not game.is_lost():
         print(f"\nWord: {game.masked_word}")
         print(f"Tries left: {game.tries_left}")
         print("Guessed:", " ".join(sorted(game.guessed_letters)))
+        if last_message:
+            print(last_message)
         letter = input("Guess a letter (? for a hint): ").strip()
 
         while letter == "?":
@@ -53,7 +56,10 @@ def play_round():
             print("Hint:", entry.get("hint", "No hint available."))
             letter = input("Guess a letter (? for a hint): ").strip()
 
-        print(MESSAGES[game.guess(letter)])
+        last_message = MESSAGES[game.guess(letter)]
+
+    if last_message:
+        print(last_message)
 
     if game.is_won():
         score = calculate_score(game.tries_left, level, hint_used)
